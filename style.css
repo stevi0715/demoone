@@ -1,0 +1,131 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #f7f7f7;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* HERO SECTION */
+.hero {
+    text-align: center;
+    padding: 120px 20px;
+    background: linear-gradient(135deg, #6ec3ff, #a8e0ff);
+    color: #fff;
+}
+
+.hero h1 {
+    font-size: 3rem;
+    margin-bottom: 10px;
+}
+
+.hero p {
+    font-size: 1.2rem;
+    margin-bottom: 20px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 12px 25px;
+    background: #4a90e2;
+    color: white;
+    border-radius: 5px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #357ab8;
+}
+
+/* FEATURES SECTION */
+.features {
+    display: flex;
+    justify-content: space-around;
+    padding: 60px 20px;
+    background: #f0f8ff;
+}
+
+.feature {
+    width: 30%;
+    text-align: center;
+}
+
+.feature h3 {
+    color: #4a90e2;
+}
+
+/* ABOUT SECTION */
+.about {
+    display: flex;
+    padding: 60px 20px;
+    gap: 40px;
+    align-items: center;
+    background: #fff;
+}
+
+.about-text {
+    flex: 1;
+}
+
+.about-img img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+/* SERVICES SECTION */
+.services {
+    padding: 60px 20px;
+    text-align: center;
+    background: #f9f9f9;
+}
+
+.service-cards {
+    display: flex;
+    justify-content: space-around;
+    margin-top: 30px;
+}
+
+.card {
+    background: white;
+    padding: 20px;
+    width: 30%;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    border-top: 4px solid #4a90e2;
+}
+
+/* CONTACT SECTION */
+.contact {
+    padding: 60px 20px;
+    text-align: center;
+    background: #eef7ff;
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 20px;
+    background: #eee;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+    .features,
+    .service-cards,
+    .about {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .feature,
+    .card {
+        width: 100%;
+        margin-bottom: 20px;
+    }
+}
